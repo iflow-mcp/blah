@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@repo/ai": "workspace:*",
-    "@blahai/cli": "workspace:*",
+    "@iflow-mcp/blah": "workspace:*",
     "@blahai/schema": "workspace:*",
     "@repo/ui": "workspace:*",
     "next": "^14.2.0",

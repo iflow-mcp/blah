@@ -33,7 +33,7 @@ export default async function BrowsePage({ searchParams }: BrowsePageProps) {
     },
   });
   
-  const tagNames = popularTags.map(tag => tag.name);
+  const tagNames = popularTags.map((tag: { name: string }) => tag.name);
   
   // In case we don't have enough tags in the database yet, we'll add some defaults
   if (tagNames.length < 5) {
@@ -60,7 +60,7 @@ export default async function BrowsePage({ searchParams }: BrowsePageProps) {
       
       {tools.length > 0 ? (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {tools.map((tool) => (
+          {tools.map((tool: any) => (
             <ToolCard key={tool.id} tool={tool} />
           ))}
         </div>

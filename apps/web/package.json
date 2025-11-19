@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@repo/ui": "workspace:*",
-    "@blahai/cli": "workspace:*",
+    "@iflow-mcp/blah": "workspace:*",
     "@blahai/schema": "workspace:*",
     "next": "^14.0.4",
     "react": "^19.0.0",
